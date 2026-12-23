@@ -1,0 +1,119 @@
+{
+  "exp_id": "Transformer_electricity_H336",
+  "model": "Transformer",
+  "dataset": "Electricity",
+  "seq_len": 96,
+  "pred_len": 336,
+  "seed": 42,
+  "params": 1780625,
+  "n_samples": [
+    17981,
+    2297,
+    4925
+  ],
+  "best_epoch": 4,
+  "val_mse": 0.19003151113116074,
+  "test_metrics": {
+    "mse": 0.23267988875183832,
+    "mae": 0.3343618526525685,
+    "near_mse": 0.19049748190763094,
+    "mid_mse": 0.24196379718925856,
+    "far_mse": 0.2655783815109373,
+    "lowfreq_mse": 0.179766074542742,
+    "highfreq_mse": 0.052913804441463756
+  },
+  "elapsed_sec": 147.67,
+  "peak_allocated_mib": 340.9,
+  "training": {
+    "batch_size": 32,
+    "epochs": 25,
+    "patience": 6,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "seq_len": 96,
+    "pred_len": 336,
+    "n_vars": 321,
+    "n_mark": 4,
+    "d_model": 256,
+    "n_heads": 8,
+    "d_ff": 512,
+    "e_layers": 3,
+    "dropout": 0.1,
+    "use_norm": true
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.33728,
+      "val_mse": 0.228422,
+      "best_epoch": 1,
+      "seconds": 16.8
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.220043,
+      "val_mse": 0.204684,
+      "best_epoch": 2,
+      "seconds": 14.46
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.18436,
+      "val_mse": 0.195684,
+      "best_epoch": 3,
+      "seconds": 14.39
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.165403,
+      "val_mse": 0.190032,
+      "best_epoch": 4,
+      "seconds": 14.5
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.15317,
+      "val_mse": 0.193952,
+      "best_epoch": 4,
+      "seconds": 14.2
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.143922,
+      "val_mse": 0.195454,
+      "best_epoch": 4,
+      "seconds": 14.82
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.136917,
+      "val_mse": 0.19909,
+      "best_epoch": 4,
+      "seconds": 14.67
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.131711,
+      "val_mse": 0.20259,
+      "best_epoch": 4,
+      "seconds": 14.6
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.127704,
+      "val_mse": 0.200449,
+      "best_epoch": 4,
+      "seconds": 14.51
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.124271,
+      "val_mse": 0.197411,
+      "best_epoch": 4,
+      "seconds": 14.73
+    }
+  ]
+}

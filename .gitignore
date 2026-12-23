@@ -1,0 +1,25 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw datasets (downloaded via --auto_download)
+datasets/
+*.csv.gz
+*.npz
+
+# Model checkpoints (large binary weights)
+*.pt
+*.pth
+*.ckpt
+*.partial
+
+# Virtual environments & IDE
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

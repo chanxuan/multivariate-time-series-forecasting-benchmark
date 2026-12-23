@@ -1,0 +1,182 @@
+{
+  "exp_id": "Transformer_electricity_H720",
+  "model": "Transformer",
+  "dataset": "Electricity",
+  "seq_len": 96,
+  "pred_len": 720,
+  "seed": 42,
+  "params": 1817873,
+  "n_samples": [
+    17597,
+    1913,
+    4541
+  ],
+  "best_epoch": 13,
+  "val_mse": 0.22289596812322532,
+  "test_metrics": {
+    "mse": 0.2711569258520633,
+    "mae": 0.3470847988661287,
+    "near_mse": 0.21884295767757386,
+    "mid_mse": 0.2751055370484518,
+    "far_mse": 0.31952228443804837,
+    "lowfreq_mse": 0.22313811060016484,
+    "highfreq_mse": 0.04801881720406335
+  },
+  "elapsed_sec": 322.53,
+  "peak_allocated_mib": 636.9,
+  "training": {
+    "batch_size": 32,
+    "epochs": 25,
+    "patience": 6,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "seq_len": 96,
+    "pred_len": 720,
+    "n_vars": 321,
+    "n_mark": 4,
+    "d_model": 256,
+    "n_heads": 8,
+    "d_ff": 512,
+    "e_layers": 3,
+    "dropout": 0.1,
+    "use_norm": true
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.368833,
+      "val_mse": 0.260999,
+      "best_epoch": 1,
+      "seconds": 16.26
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.23153,
+      "val_mse": 0.23079,
+      "best_epoch": 2,
+      "seconds": 16.42
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.19942,
+      "val_mse": 0.227215,
+      "best_epoch": 3,
+      "seconds": 16.8
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.182466,
+      "val_mse": 0.239757,
+      "best_epoch": 3,
+      "seconds": 14.68
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.171414,
+      "val_mse": 0.227641,
+      "best_epoch": 3,
+      "seconds": 13.94
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.163498,
+      "val_mse": 0.22483,
+      "best_epoch": 6,
+      "seconds": 13.97
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.157272,
+      "val_mse": 0.234532,
+      "best_epoch": 6,
+      "seconds": 14.93
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.152732,
+      "val_mse": 0.229357,
+      "best_epoch": 6,
+      "seconds": 17.73
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.148984,
+      "val_mse": 0.226728,
+      "best_epoch": 6,
+      "seconds": 16.18
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.144875,
+      "val_mse": 0.224001,
+      "best_epoch": 10,
+      "seconds": 17.04
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.139797,
+      "val_mse": 0.2245,
+      "best_epoch": 10,
+      "seconds": 16.09
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.136738,
+      "val_mse": 0.230325,
+      "best_epoch": 10,
+      "seconds": 18.28
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.134474,
+      "val_mse": 0.222896,
+      "best_epoch": 13,
+      "seconds": 18.16
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.132654,
+      "val_mse": 0.225492,
+      "best_epoch": 13,
+      "seconds": 18.39
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.131033,
+      "val_mse": 0.22441,
+      "best_epoch": 13,
+      "seconds": 18.58
+    },
+    {
+      "epoch": 16,
+      "train_mse": 0.129678,
+      "val_mse": 0.224942,
+      "best_epoch": 13,
+      "seconds": 18.82
+    },
+    {
+      "epoch": 17,
+      "train_mse": 0.128418,
+      "val_mse": 0.22785,
+      "best_epoch": 13,
+      "seconds": 18.39
+    },
+    {
+      "epoch": 18,
+      "train_mse": 0.127292,
+      "val_mse": 0.224445,
+      "best_epoch": 13,
+      "seconds": 19.25
+    },
+    {
+      "epoch": 19,
+      "train_mse": 0.126313,
+      "val_mse": 0.227006,
+      "best_epoch": 13,
+      "seconds": 18.62
+    }
+  ]
+}

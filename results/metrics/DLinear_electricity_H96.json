@@ -1,0 +1,219 @@
+{
+  "exp_id": "DLinear_electricity_H96",
+  "model": "DLinear",
+  "dataset": "Electricity",
+  "seq_len": 96,
+  "pred_len": 96,
+  "seed": 42,
+  "params": 18624,
+  "n_samples": [
+    18221,
+    2537,
+    5165
+  ],
+  "best_epoch": 22,
+  "val_mse": 0.17320591116769066,
+  "test_metrics": {
+    "mse": 0.1945449838136159,
+    "mae": 0.27714507168489183,
+    "near_mse": 0.1761042768061581,
+    "mid_mse": 0.22458278004422025,
+    "far_mse": 0.18294789532673525,
+    "lowfreq_mse": 0.15534477386316772,
+    "highfreq_mse": 0.03920020057532879
+  },
+  "elapsed_sec": 87.4,
+  "peak_allocated_mib": 113.4,
+  "training": {
+    "batch_size": 32,
+    "epochs": 25,
+    "patience": 6,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "seq_len": 96,
+    "pred_len": 96,
+    "n_vars": 321,
+    "kernel_size": 25,
+    "individual": false
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.265274,
+      "val_mse": 0.190533,
+      "best_epoch": 1,
+      "seconds": 3.83
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.206346,
+      "val_mse": 0.1801,
+      "best_epoch": 2,
+      "seconds": 3.65
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.199922,
+      "val_mse": 0.176985,
+      "best_epoch": 3,
+      "seconds": 3.49
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.197399,
+      "val_mse": 0.175018,
+      "best_epoch": 4,
+      "seconds": 3.37
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.196212,
+      "val_mse": 0.174183,
+      "best_epoch": 5,
+      "seconds": 3.38
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.195541,
+      "val_mse": 0.174045,
+      "best_epoch": 6,
+      "seconds": 3.72
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.195293,
+      "val_mse": 0.173812,
+      "best_epoch": 7,
+      "seconds": 3.39
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.195069,
+      "val_mse": 0.173556,
+      "best_epoch": 8,
+      "seconds": 3.3
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.194987,
+      "val_mse": 0.173346,
+      "best_epoch": 9,
+      "seconds": 3.42
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.194908,
+      "val_mse": 0.173527,
+      "best_epoch": 9,
+      "seconds": 3.56
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.19486,
+      "val_mse": 0.173867,
+      "best_epoch": 9,
+      "seconds": 3.63
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.194825,
+      "val_mse": 0.173271,
+      "best_epoch": 12,
+      "seconds": 3.51
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.194795,
+      "val_mse": 0.173777,
+      "best_epoch": 12,
+      "seconds": 3.42
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.19479,
+      "val_mse": 0.17325,
+      "best_epoch": 14,
+      "seconds": 3.33
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.194755,
+      "val_mse": 0.173422,
+      "best_epoch": 14,
+      "seconds": 3.4
+    },
+    {
+      "epoch": 16,
+      "train_mse": 0.194713,
+      "val_mse": 0.173537,
+      "best_epoch": 14,
+      "seconds": 3.53
+    },
+    {
+      "epoch": 17,
+      "train_mse": 0.194665,
+      "val_mse": 0.173365,
+      "best_epoch": 14,
+      "seconds": 3.3
+    },
+    {
+      "epoch": 18,
+      "train_mse": 0.194677,
+      "val_mse": 0.173345,
+      "best_epoch": 14,
+      "seconds": 3.5
+    },
+    {
+      "epoch": 19,
+      "train_mse": 0.194653,
+      "val_mse": 0.173248,
+      "best_epoch": 19,
+      "seconds": 3.48
+    },
+    {
+      "epoch": 20,
+      "train_mse": 0.194619,
+      "val_mse": 0.173483,
+      "best_epoch": 19,
+      "seconds": 3.37
+    },
+    {
+      "epoch": 21,
+      "train_mse": 0.194592,
+      "val_mse": 0.173218,
+      "best_epoch": 21,
+      "seconds": 3.38
+    },
+    {
+      "epoch": 22,
+      "train_mse": 0.194579,
+      "val_mse": 0.173206,
+      "best_epoch": 22,
+      "seconds": 3.53
+    },
+    {
+      "epoch": 23,
+      "train_mse": 0.194574,
+      "val_mse": 0.173276,
+      "best_epoch": 22,
+      "seconds": 4.16
+    },
+    {
+      "epoch": 24,
+      "train_mse": 0.19458,
+      "val_mse": 0.173277,
+      "best_epoch": 22,
+      "seconds": 3.21
+    },
+    {
+      "epoch": 25,
+      "train_mse": 0.194575,
+      "val_mse": 0.173235,
+      "best_epoch": 22,
+      "seconds": 3.55
+    }
+  ]
+}

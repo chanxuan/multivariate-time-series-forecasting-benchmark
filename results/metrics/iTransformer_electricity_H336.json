@@ -1,0 +1,201 @@
+{
+  "exp_id": "iTransformer_electricity_H336",
+  "model": "iTransformer",
+  "dataset": "Electricity",
+  "seq_len": 96,
+  "pred_len": 336,
+  "seed": 42,
+  "params": 4957008,
+  "n_samples": [
+    17981,
+    2297,
+    4925
+  ],
+  "best_epoch": 15,
+  "val_mse": 0.1575467315653526,
+  "test_metrics": {
+    "mse": 0.18012705239341495,
+    "mae": 0.27370056555008104,
+    "near_mse": 0.1405312033712745,
+    "mid_mse": 0.19188685343853848,
+    "far_mse": 0.2079630963994011,
+    "lowfreq_mse": 0.14220148632327592,
+    "highfreq_mse": 0.037925555405347644
+  },
+  "elapsed_sec": 458.52,
+  "peak_allocated_mib": 1252.4,
+  "training": {
+    "batch_size": 32,
+    "epochs": 25,
+    "patience": 6,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "enc_in": 321,
+    "seq_len": 96,
+    "pred_len": 336,
+    "d_model": 512,
+    "d_ff": 512,
+    "e_layers": 3,
+    "use_norm": true,
+    "activation": "gelu",
+    "n_heads": 8,
+    "factor": 1,
+    "embed": "timeF",
+    "freq": "h",
+    "output_attention": false,
+    "dropout": 0.1,
+    "class_strategy": "projection"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.243698,
+      "val_mse": 0.179827,
+      "best_epoch": 1,
+      "seconds": 12.86
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.209697,
+      "val_mse": 0.169811,
+      "best_epoch": 2,
+      "seconds": 22.27
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.200918,
+      "val_mse": 0.165841,
+      "best_epoch": 3,
+      "seconds": 22.45
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.195547,
+      "val_mse": 0.162798,
+      "best_epoch": 4,
+      "seconds": 22.04
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.191382,
+      "val_mse": 0.162325,
+      "best_epoch": 5,
+      "seconds": 22.27
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.188026,
+      "val_mse": 0.161154,
+      "best_epoch": 6,
+      "seconds": 22.37
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.18525,
+      "val_mse": 0.159528,
+      "best_epoch": 7,
+      "seconds": 22.11
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.18229,
+      "val_mse": 0.16442,
+      "best_epoch": 7,
+      "seconds": 22.24
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.179535,
+      "val_mse": 0.161088,
+      "best_epoch": 7,
+      "seconds": 22.18
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.176623,
+      "val_mse": 0.161023,
+      "best_epoch": 7,
+      "seconds": 22.39
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.174006,
+      "val_mse": 0.162147,
+      "best_epoch": 7,
+      "seconds": 22.32
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.171706,
+      "val_mse": 0.159469,
+      "best_epoch": 12,
+      "seconds": 22.18
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.169181,
+      "val_mse": 0.160637,
+      "best_epoch": 12,
+      "seconds": 22.44
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.167245,
+      "val_mse": 0.158713,
+      "best_epoch": 14,
+      "seconds": 22.15
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.165237,
+      "val_mse": 0.157547,
+      "best_epoch": 15,
+      "seconds": 22.33
+    },
+    {
+      "epoch": 16,
+      "train_mse": 0.163594,
+      "val_mse": 0.15916,
+      "best_epoch": 15,
+      "seconds": 22.36
+    },
+    {
+      "epoch": 17,
+      "train_mse": 0.162183,
+      "val_mse": 0.159923,
+      "best_epoch": 15,
+      "seconds": 22.15
+    },
+    {
+      "epoch": 18,
+      "train_mse": 0.160908,
+      "val_mse": 0.158954,
+      "best_epoch": 15,
+      "seconds": 22.45
+    },
+    {
+      "epoch": 19,
+      "train_mse": 0.159858,
+      "val_mse": 0.158154,
+      "best_epoch": 15,
+      "seconds": 22.3
+    },
+    {
+      "epoch": 20,
+      "train_mse": 0.158888,
+      "val_mse": 0.158304,
+      "best_epoch": 15,
+      "seconds": 22.26
+    },
+    {
+      "epoch": 21,
+      "train_mse": 0.158078,
+      "val_mse": 0.158444,
+      "best_epoch": 15,
+      "seconds": 22.39
+    }
+  ]
+}

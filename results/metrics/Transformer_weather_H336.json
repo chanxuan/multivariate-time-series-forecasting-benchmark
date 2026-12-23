@@ -1,0 +1,91 @@
+{
+  "exp_id": "Transformer_weather_H336",
+  "model": "Transformer",
+  "dataset": "Weather",
+  "seq_len": 96,
+  "pred_len": 336,
+  "seed": 42,
+  "params": 1626725,
+  "n_samples": [
+    36456,
+    4935,
+    10204
+  ],
+  "best_epoch": 1,
+  "val_mse": 0.5921890320943632,
+  "test_metrics": {
+    "mse": 0.3283772915691138,
+    "mae": 0.33881113865751206,
+    "near_mse": 0.22607440122623196,
+    "mid_mse": 0.3490204174481703,
+    "far_mse": 0.4100370527166691,
+    "lowfreq_mse": 0.30595806467399816,
+    "highfreq_mse": 0.022419223512405755
+  },
+  "elapsed_sec": 150.97,
+  "peak_allocated_mib": 147.7,
+  "training": {
+    "batch_size": 32,
+    "epochs": 15,
+    "patience": 5,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "seq_len": 96,
+    "pred_len": 336,
+    "n_vars": 21,
+    "n_mark": 4,
+    "d_model": 256,
+    "n_heads": 8,
+    "d_ff": 512,
+    "e_layers": 3,
+    "dropout": 0.1,
+    "use_norm": true
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.563685,
+      "val_mse": 0.592189,
+      "best_epoch": 1,
+      "seconds": 27.02
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.430826,
+      "val_mse": 0.631951,
+      "best_epoch": 1,
+      "seconds": 25.21
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.372406,
+      "val_mse": 0.670474,
+      "best_epoch": 1,
+      "seconds": 24.5
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.341132,
+      "val_mse": 0.689651,
+      "best_epoch": 1,
+      "seconds": 24.64
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.315389,
+      "val_mse": 0.707019,
+      "best_epoch": 1,
+      "seconds": 24.94
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.297377,
+      "val_mse": 0.717644,
+      "best_epoch": 1,
+      "seconds": 24.67
+    }
+  ]
+}

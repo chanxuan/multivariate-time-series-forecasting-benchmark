@@ -1,0 +1,117 @@
+{
+  "exp_id": "iTransformer_weather_H720",
+  "model": "iTransformer",
+  "dataset": "Weather",
+  "seq_len": 96,
+  "pred_len": 720,
+  "seed": 42,
+  "params": 5154000,
+  "n_samples": [
+    36072,
+    4551,
+    9820
+  ],
+  "best_epoch": 4,
+  "val_mse": 0.7167192194917043,
+  "test_metrics": {
+    "mse": 0.3574536585582482,
+    "mae": 0.3493810954783659,
+    "near_mse": 0.2393313200354395,
+    "mid_mse": 0.38781347342915284,
+    "far_mse": 0.4452161825653176,
+    "lowfreq_mse": 0.33554533965001915,
+    "highfreq_mse": 0.021908315122214243
+  },
+  "elapsed_sec": 58.08,
+  "peak_allocated_mib": 172.7,
+  "training": {
+    "batch_size": 32,
+    "epochs": 15,
+    "patience": 5,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "enc_in": 21,
+    "seq_len": 96,
+    "pred_len": 720,
+    "d_model": 512,
+    "d_ff": 512,
+    "e_layers": 3,
+    "use_norm": true,
+    "activation": "gelu",
+    "n_heads": 8,
+    "factor": 1,
+    "embed": "timeF",
+    "freq": "h",
+    "output_attention": false,
+    "dropout": 0.1,
+    "class_strategy": "projection"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.716252,
+      "val_mse": 0.742282,
+      "best_epoch": 1,
+      "seconds": 5.84
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.689303,
+      "val_mse": 0.740369,
+      "best_epoch": 2,
+      "seconds": 5.75
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.674616,
+      "val_mse": 0.723838,
+      "best_epoch": 3,
+      "seconds": 5.36
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.652024,
+      "val_mse": 0.716719,
+      "best_epoch": 4,
+      "seconds": 6.82
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.632068,
+      "val_mse": 0.723808,
+      "best_epoch": 4,
+      "seconds": 6.87
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.608241,
+      "val_mse": 0.724749,
+      "best_epoch": 4,
+      "seconds": 6.95
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.579386,
+      "val_mse": 0.742915,
+      "best_epoch": 4,
+      "seconds": 6.68
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.551887,
+      "val_mse": 0.764127,
+      "best_epoch": 4,
+      "seconds": 6.9
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.525555,
+      "val_mse": 0.76317,
+      "best_epoch": 4,
+      "seconds": 6.9
+    }
+  ]
+}

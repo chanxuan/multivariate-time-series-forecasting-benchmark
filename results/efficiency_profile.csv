@@ -1,0 +1,21 @@
+dataset,horizon,model,params,infer_ms_per_batch,infer_samples_per_sec,train_step_ms,infer_peak_mib,train_peak_mib,gpu
+Weather,96,DLinear,18624,0.81,39455.3,2.83,9.8,18.4,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,96,TCN,469877,6.73,4751.8,16.54,25.4,50.1,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,96,Transformer,1603445,5.54,5777.7,15.26,45.9,121.0,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,96,PatchTST,548704,6.48,4940.4,18.39,56.3,183.4,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,96,iTransformer,4833888,5.03,6360.3,15.26,53.8,118.5,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,720,DLinear,139680,0.77,41763.9,2.1,22.4,27.8,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,720,TCN,530405,4.49,7127.0,12.29,27.0,58.0,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,720,Transformer,1663973,4.56,7013.9,14.34,53.6,145.4,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,720,PatchTST,1507792,4.79,6675.5,16.97,60.9,192.7,NVIDIA GeForce RTX 4060 Laptop GPU
+Weather,720,iTransformer,5154000,4.9,6526.8,17.05,56.5,128.1,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,96,DLinear,18624,0.79,40752.1,1.75,40.2,48.4,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,96,TCN,662177,4.61,6947.1,12.02,43.1,82.7,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,96,Transformer,1757345,5.33,6005.3,12.03,58.0,146.3,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,96,PatchTST,548704,53.77,595.2,140.2,575.1,2503.0,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,96,iTransformer,4833888,18.93,1690.1,67.92,342.5,1198.2,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,720,DLinear,139680,0.86,37115.4,3.23,98.9,179.8,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,720,TCN,722705,4.73,6764.8,11.87,128.7,216.7,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,720,Transformer,1817873,5.5,5822.8,14.07,147.2,301.1,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,720,PatchTST,1507792,53.41,599.1,139.48,602.3,2579.5,NVIDIA GeForce RTX 4060 Laptop GPU
+Electricity,720,iTransformer,5154000,20.35,1572.3,67.05,368.2,1309.4,NVIDIA GeForce RTX 4060 Laptop GPU

@@ -1,0 +1,233 @@
+{
+  "exp_id": "PatchTST_electricity_H192",
+  "model": "PatchTST",
+  "dataset": "Electricity",
+  "seq_len": 96,
+  "pred_len": 192,
+  "seed": 42,
+  "params": 696256,
+  "n_samples": [
+    18125,
+    2441,
+    5069
+  ],
+  "best_epoch": 23,
+  "val_mse": 0.15365755781803628,
+  "test_metrics": {
+    "mse": 0.17668445648566783,
+    "mae": 0.2628538355316633,
+    "near_mse": 0.16504812278374822,
+    "mid_mse": 0.17040283431488862,
+    "far_mse": 0.19460241599688416,
+    "lowfreq_mse": 0.13882290401092742,
+    "highfreq_mse": 0.03786153888031365
+  },
+  "elapsed_sec": 545.41,
+  "peak_allocated_mib": 2513.8,
+  "training": {
+    "batch_size": 32,
+    "epochs": 25,
+    "patience": 6,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "grad_clip": 2.0
+  },
+  "model_args": {
+    "enc_in": 321,
+    "seq_len": 96,
+    "pred_len": 192,
+    "e_layers": 3,
+    "n_heads": 16,
+    "d_model": 128,
+    "d_ff": 256,
+    "dropout": 0.2,
+    "fc_dropout": 0.2,
+    "head_dropout": 0.0,
+    "patch_len": 16,
+    "stride": 8,
+    "padding_patch": "end",
+    "revin": true,
+    "individual": false,
+    "affine": false,
+    "subtract_last": false,
+    "decomposition": false,
+    "kernel_size": 25
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_mse": 0.230905,
+      "val_mse": 0.170988,
+      "best_epoch": 1,
+      "seconds": 21.89
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.203495,
+      "val_mse": 0.168128,
+      "best_epoch": 2,
+      "seconds": 21.82
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.198305,
+      "val_mse": 0.167164,
+      "best_epoch": 3,
+      "seconds": 21.86
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.194988,
+      "val_mse": 0.165623,
+      "best_epoch": 4,
+      "seconds": 21.79
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.192174,
+      "val_mse": 0.163074,
+      "best_epoch": 5,
+      "seconds": 21.76
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.190188,
+      "val_mse": 0.162231,
+      "best_epoch": 6,
+      "seconds": 21.72
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.18853,
+      "val_mse": 0.16118,
+      "best_epoch": 7,
+      "seconds": 21.78
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.187127,
+      "val_mse": 0.160392,
+      "best_epoch": 8,
+      "seconds": 21.76
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.185943,
+      "val_mse": 0.159244,
+      "best_epoch": 9,
+      "seconds": 21.79
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.184889,
+      "val_mse": 0.158227,
+      "best_epoch": 10,
+      "seconds": 21.88
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.183896,
+      "val_mse": 0.157997,
+      "best_epoch": 11,
+      "seconds": 21.9
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.183144,
+      "val_mse": 0.157264,
+      "best_epoch": 12,
+      "seconds": 21.7
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.18245,
+      "val_mse": 0.156583,
+      "best_epoch": 13,
+      "seconds": 21.84
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.181766,
+      "val_mse": 0.155885,
+      "best_epoch": 14,
+      "seconds": 21.9
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.181233,
+      "val_mse": 0.155804,
+      "best_epoch": 15,
+      "seconds": 21.9
+    },
+    {
+      "epoch": 16,
+      "train_mse": 0.180627,
+      "val_mse": 0.154785,
+      "best_epoch": 16,
+      "seconds": 21.86
+    },
+    {
+      "epoch": 17,
+      "train_mse": 0.180261,
+      "val_mse": 0.154987,
+      "best_epoch": 16,
+      "seconds": 21.79
+    },
+    {
+      "epoch": 18,
+      "train_mse": 0.179777,
+      "val_mse": 0.154623,
+      "best_epoch": 18,
+      "seconds": 21.78
+    },
+    {
+      "epoch": 19,
+      "train_mse": 0.179505,
+      "val_mse": 0.154275,
+      "best_epoch": 19,
+      "seconds": 21.89
+    },
+    {
+      "epoch": 20,
+      "train_mse": 0.179198,
+      "val_mse": 0.153742,
+      "best_epoch": 20,
+      "seconds": 21.81
+    },
+    {
+      "epoch": 21,
+      "train_mse": 0.178989,
+      "val_mse": 0.153875,
+      "best_epoch": 20,
+      "seconds": 21.82
+    },
+    {
+      "epoch": 22,
+      "train_mse": 0.178753,
+      "val_mse": 0.153816,
+      "best_epoch": 20,
+      "seconds": 21.72
+    },
+    {
+      "epoch": 23,
+      "train_mse": 0.178649,
+      "val_mse": 0.153658,
+      "best_epoch": 23,
+      "seconds": 21.77
+    },
+    {
+      "epoch": 24,
+      "train_mse": 0.178518,
+      "val_mse": 0.153877,
+      "best_epoch": 23,
+      "seconds": 21.79
+    },
+    {
+      "epoch": 25,
+      "train_mse": 0.178379,
+      "val_mse": 0.153705,
+      "best_epoch": 23,
+      "seconds": 21.87
+    }
+  ]
+}
